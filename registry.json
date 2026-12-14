@@ -2,6 +2,7 @@
     "button": {
         "category": "ui",
         "desc": "Button Component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Button/Button.vue",
             "components/ui/Button/index.ts",
@@ -13,6 +14,7 @@
     "card": {
         "category": "ui",
         "desc": "Card component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Card/Card.vue",
             "components/ui/Card/CardHeader.vue",
@@ -28,6 +30,7 @@
     "tabs": {
         "category": "ui",
         "desc": "Tabs Component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Tabs/Tab.vue", 
             "components/ui/Tabs/Tabs.vue", 
@@ -44,6 +47,7 @@
     "input": { 
         "category": "ui",
         "desc": "Input Component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Input/Input.vue", 
             "components/ui/Input/index.ts", 
@@ -55,6 +59,7 @@
     "select": { 
         "category": "ui",
         "desc": "Select Component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Select/Select.vue", 
             "components/ui/Select/SelectOption.vue", 
@@ -65,6 +70,7 @@
     "progress": { 
         "category": "ui",
         "desc": "Progress Component",
+        "version": "1.0.0",
         "files": [
             "components/ui/Progress/LinearProgress.vue", 
             "components/ui/Progress/CircularProgress.vue", 
@@ -76,6 +82,7 @@
     "form": {
         "category": "feedback",
         "desc": "Form Component",
+        "version": "1.0.0",
         "files": [
             "components/feedback/Form/FormField.vue",
             "components/feedback/Form/index.ts",
@@ -87,6 +94,7 @@
     "container": {
         "category": "layout",
         "desc": "Container Component",
+        "version": "1.0.0",
         "files": [
             "components/layout/Container/Container.vue",
             "components/layout/Container/index.ts"
@@ -96,6 +104,7 @@
     "spacer": {
         "category": "layout",
         "desc": "Spacer Component",
+        "version": "1.0.0",
         "files": [
             "components/layout/Spacer/Spacer.vue",
             "components/layout/Spacer/index.ts"
@@ -105,6 +114,7 @@
     "theme": {
         "category": "theme",
         "desc": "Theme (only here for a little while.)",
+        "version": "1.0.0",
         "files": [
             "components/theme/colors.ts",
             "components/theme/radius.ts",
