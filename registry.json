@@ -25,7 +25,8 @@
             "components/ui/Card/CardContent.vue",
             "components/ui/Card/CardFooter.vue",
             "components/ui/Card/index.ts"
-        ]
+        ],
+        "docs": "docs/ui/card.md"
     },
 
     "tabs": {
