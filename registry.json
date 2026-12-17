@@ -8,7 +8,8 @@
             "components/ui/Button/index.ts",
             "components/ui/Button/button.types.ts",
             "components/ui/Button/button.variants.ts"
-        ]
+        ],
+        "docs": "docs/ui/button.md"
     },
 
     "card": {
