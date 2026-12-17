@@ -43,7 +43,8 @@
             "components/ui/Tabs/tabs.context.ts", 
             "components/ui/Tabs/tabs.types.ts", 
             "components/ui/Tabs/tabs.variants.ts" 
-        ]
+        ],
+        "docs": "docs/ui/tabs.md"
     },
 
     "input": { 
