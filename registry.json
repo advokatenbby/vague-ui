@@ -79,7 +79,8 @@
             "components/ui/Progress/CircularProgress.vue", 
             "components/ui/Progress/progress.types.ts", 
             "components/ui/Progress/index.ts" 
-        ]
+        ],
+        "docs": "docs/ui/progress.md"
     },
 
     "form": {
