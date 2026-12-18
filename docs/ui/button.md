@@ -1,124 +1,147 @@
 # Button
 
-A customizable button component with multiple visual variants and sizes. Designed for consistent actions throughout your application.
+The `Button` component provides a consistent way to trigger actions throughout your application. It supports multiple visual variants, sizes, loading states, and full-width layouts.
 
-## Installation
+## Import
 
-Install the Button component using the Vague CLI:
-
-```bash
-vague add button
+```ts
+import Button from '@/components/ui/Button/Button.vue'
 ```
 
-## Usage
-
-Import the Button component:
+## Basic usage
 
 ```vue
-<script setup lang="ts">
-import { Button } from "@/components/ui/Button";
-</script>
-
-<template>
-  <Button>
-    Click me
-  </Button>
-</template>
+<Button>Click me</Button>
 ```
 
 ## Variants
 
-Button supports four visual variants.
+Buttons support four visual variants:
 
 | Variant | Description |
 |---|---|
-| `default` | Dark background with subtle border. |
-| `ghost` | Transparent background with hover effect. |
-| `outline` | Outlined button with transparent background. |
-| `danger` | Red styling for destructive actions. |
-
-### Examples
+| `default` | Standard button style |
+| `outline` | Transparent background with a border |
+| `ghost` | Minimal button without a visible border |
+| `danger` | Used for destructive or potentially dangerous actions |
 
 ```vue
-<template>
-  <div class="flex gap-3">
-    <Button variant="default">Default</Button>
-    <Button variant="ghost">Ghost</Button>
-    <Button variant="outline">Outline</Button>
-    <Button variant="danger">Delete</Button>
-  </div>
-</template>
+<Button variant="default">Default</Button>
+<Button variant="outline">Outline</Button>
+<Button variant="ghost">Ghost</Button>
+<Button variant="danger">Delete</Button>
 ```
+
+The default variant is `default`.
 
 ## Sizes
 
-Button supports three sizes.
+Three sizes are available:
 
 | Size | Description |
 |---|---|
-| `sm` | Small button. |
-| `md` | Medium button (default). |
-| `lg` | Large button. |
-
-### Examples
+| `sm` | Small button |
+| `md` | Medium button (default) |
+| `lg` | Large button |
 
 ```vue
-<template>
-  <div class="flex items-center gap-3">
-    <Button size="sm">Small</Button>
-    <Button size="md">Medium</Button>
-    <Button size="lg">Large</Button>
-  </div>
-</template>
+<Button size="sm">Small</Button>
+<Button size="md">Medium</Button>
+<Button size="lg">Large</Button>
+```
+
+## Full width
+
+Use the `fullWidth` prop to make a button take up the full width of its parent container.
+
+```vue
+<Button fullWidth>
+  Continue
+</Button>
+```
+
+By default, `fullWidth` is `false`.
+
+## Loading state
+
+Use `loading` to indicate that an action is currently being processed.
+
+A loading spinner is displayed automatically, and the button becomes disabled while loading.
+
+```vue
+<Button loading>
+  Saving...
+</Button>
+```
+
+## Disabled state
+
+Use `disabled` to prevent user interaction.
+
+```vue
+<Button disabled>
+  Unavailable
+</Button>
+```
+
+## Button type
+
+The component supports native HTML button types:
+
+- `button`
+- `submit`
+- `reset`
+
+The default type is `button`.
+
+```vue
+<form>
+  <Button type="submit">
+    Submit
+  </Button>
+</form>
 ```
 
 ## Props
 
-| Prop | Type | Default |
-|---|---|---|
-| `variant` | `ButtonVariant` | `default` |
-| `size` | `ButtonSize` | `md` |
+| Prop | Type | Default | Description |
+|---|---|---|---|
+| `variant` | `ButtonVariant` | `default` | Visual style of the button |
+| `size` | `ButtonSize` | `md` | Button size |
+| `type` | `ButtonType` | `button` | Native HTML button type |
+| `disabled` | `boolean` | `false` | Disables the button |
+| `loading` | `boolean` | `false` | Shows a loading spinner and disables interaction |
+| `fullWidth` | `boolean` | `false` | Makes the button fill its parent's width |
 
-### TypeScript Types
-
-```ts
-type ButtonVariant =
-  | "default"
-  | "ghost"
-  | "outline"
-  | "danger";
-
-type ButtonSize =
-  | "sm"
-  | "md"
-  | "lg";
-```
-
-## Combining Variants and Sizes
-
-You can combine any supported variant with any supported size.
+## Complete example
 
 ```vue
 <template>
-  <Button variant="danger" size="lg">
-    Delete account
-  </Button>
+  <div class="flex flex-col gap-3">
+    <Button>Continue</Button>
+
+    <Button variant="outline">
+      Cancel
+    </Button>
+
+    <Button variant="danger">
+      Delete account
+    </Button>
+
+    <Button fullWidth>
+      Get started
+    </Button>
+
+    <Button loading>
+      Saving...
+    </Button>
+  </div>
 </template>
-```
-
-## Component Structure
-
-```text
-Button/
-├── Button.vue
-├── index.ts
-├── button.types.ts
-└── button.variants.ts
 ```
 
 ## Notes
 
-- Button uses Vue's default slot for its content.
-- The default variant is `default`.
-- The default size is `md`.
-- Variants and sizes are defined using Tailwind CSS utility classes.
+- Button content is provided through the default slot.
+- Loading buttons are automatically disabled.
+- Use `type="submit"` when submitting forms.
+- Use the danger variant for destructive actions.
