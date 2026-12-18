@@ -2,7 +2,7 @@
     "button": {
         "category": "ui",
         "desc": "Button Component",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "files": [
             "components/ui/Button/Button.vue",
             "components/ui/Button/index.ts",
@@ -15,7 +15,7 @@
     "card": {
         "category": "ui",
         "desc": "Card component",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "files": [
             "components/ui/Card/Card.vue",
             "components/ui/Card/CardHeader.vue",
