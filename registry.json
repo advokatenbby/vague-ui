@@ -24,6 +24,8 @@
             "components/ui/Card/CardDesc.vue",
             "components/ui/Card/CardContent.vue",
             "components/ui/Card/CardFooter.vue",
+            "components/ui/Card/card.types.ts",
+            "components/ui/Card/card.context.ts",
             "components/ui/Card/index.ts"
         ],
         "docs": "docs/ui/card.md"
